@@ -2,7 +2,7 @@
 
 The classic snake game in a desktop window, written with Tkinter. Steer with the arrow keys.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ## Run it
 
